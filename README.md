@@ -15,7 +15,7 @@ Teclado Wixárika (WERTY) es una aplicación gratuita para Android creada para f
 ## Características
 
 - Distribución personalizada Wixárika (WERTY).
-- Vocales especiales: ɨ, Ɨ, ɨ́, ɨ̀, ɨ̂, ɨ̈ y ɨ̃.
+- Vocales especiales: a, e, i, u, ɨ.
 - Acceso a números y símbolos.
 - Emojis.
 - Mayúsculas y bloqueo de mayúsculas.
