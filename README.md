@@ -1,2 +1,55 @@
-# Teclado-Wixarika-WERTY
-Teclado gratuito para Android con distribución y caracteres de la lengua wixárika (WERTY).
+# Teclado Wixárika (WERTY)
+
+**Un teclado diseñado para escribir en lengua wixárika.**
+
+Desarrollado por **Chávez de la O**.
+
+[![Última versión](https://img.shields.io/github/v/release/Ihshx/Teclado-Wixarika-WERTY?label=versi%C3%B3n)](https://github.com/Ihshx/Teclado-Wixarika-WERTY/releases/latest)
+
+[![Descargas](https://img.shields.io/github/downloads/Ihshx/Teclado-Wixarika-WERTY/total)](https://github.com/Ihshx/Teclado-Wixarika-WERTY/releases)
+
+## Acerca del proyecto
+
+Teclado Wixárika (WERTY) es una aplicación gratuita para Android creada para facilitar la escritura en lengua wixárika mediante una distribución de teclado personalizada y caracteres especiales.
+
+## Características
+
+- Distribución personalizada Wixárika (WERTY).
+- Vocales especiales: ɨ, Ɨ, ɨ́, ɨ̀, ɨ̂, ɨ̈ y ɨ̃.
+- Acceso a números y símbolos.
+- Emojis.
+- Mayúsculas y bloqueo de mayúsculas.
+- Adaptación al modo oscuro.
+- Funcionamiento sin conexión a internet.
+
+## Capturas de pantalla
+
+Consulta las ilustraciones promocionales en la carpeta [CAPTURAS](CAPTURAS/).
+
+## Descargar
+
+**[DESCARGAR TECLADO WIXÁRIKA (WERTY) v8.0](https://github.com/Ihshx/Teclado-Wixarika-WERTY/releases/latest)**
+
+La aplicación se distribuye mediante un archivo APK para Android.
+
+## Instalación
+
+1. Descarga el APK.
+2. Abre el archivo en tu dispositivo Android.
+3. Autoriza la instalación desde esa fuente si Android lo solicita.
+4. Activa el teclado desde los ajustes de idioma y entrada.
+5. Selecciona Wixárika (WERTY).
+
+## Desarrollador
+
+**Chávez de la O**
+
+Proyecto dedicado a facilitar la escritura digital en lengua wixárika.
+
+## Privacidad
+
+Consulta nuestra política de privacidad antes de utilizar la aplicación.
+
+---
+
+© Chávez de la O. Teclado Wixárika (WERTY).
