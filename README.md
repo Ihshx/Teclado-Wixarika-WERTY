@@ -24,7 +24,26 @@ Teclado Wixárika (WERTY) es una aplicación gratuita para Android creada para f
 
 ## Capturas de pantalla
 
-Consulta las ilustraciones promocionales en la carpeta [CAPTURAS](CAPTURAS/).
+### Activación del teclado
+![Activación](CAPTURAS/ilustraciones_promocionales/promo_01_activacion.png)
+
+### Escritura en wixárika
+![Escritura](CAPTURAS/ilustraciones_promocionales/promo_02_escribe.png)
+
+### Vocales y acentos especiales
+![Acentos](CAPTURAS/ilustraciones_promocionales/promo_03_acentos.png)
+
+### Mayúsculas
+![Mayúsculas](CAPTURAS/ilustraciones_promocionales/promo_04_mayusculas.png)
+
+### Números y símbolos
+![Números](CAPTURAS/ilustraciones_promocionales/promo_05_numeros.png)
+
+### Emojis
+![Emojis](CAPTURAS/ilustraciones_promocionales/promo_06_emojis.png)
+
+### Modo oscuro
+![Modo oscuro](CAPTURAS/ilustraciones_promocionales/promo_07_modo_oscuro.png)
 
 ## Descargar
 
