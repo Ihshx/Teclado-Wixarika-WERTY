@@ -22,28 +22,27 @@ Teclado Wixárika (WERTY) es una aplicación gratuita para Android creada para f
 - Adaptación al modo oscuro.
 - Funcionamiento sin conexión a internet.
 
+
 ## Capturas de pantalla
 
-### Activación del teclado
-![Activación](CAPTURAS/ilustraciones_promocionales/promo_01_activacion.png)
+<p align="center">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_01_activacion.png" width="65%" alt="Activación del teclado Wixárika">
+</p>
 
-### Escritura en wixárika
-![Escritura](CAPTURAS/ilustraciones_promocionales/promo_02_escribe.png)
+<p align="center">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_02_escribe.png" width="32%" alt="Escritura en wixárika">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_03_acentos.png" width="32%" alt="Vocales y acentos">
+</p>
 
-### Vocales y acentos especiales
-![Acentos](CAPTURAS/ilustraciones_promocionales/promo_03_acentos.png)
+<p align="center">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_04_mayusculas.png" width="32%" alt="Mayúsculas">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_05_numeros.png" width="32%" alt="Números y símbolos">
+</p>
 
-### Mayúsculas
-![Mayúsculas](CAPTURAS/ilustraciones_promocionales/promo_04_mayusculas.png)
-
-### Números y símbolos
-![Números](CAPTURAS/ilustraciones_promocionales/promo_05_numeros.png)
-
-### Emojis
-![Emojis](CAPTURAS/ilustraciones_promocionales/promo_06_emojis.png)
-
-### Modo oscuro
-![Modo oscuro](CAPTURAS/ilustraciones_promocionales/promo_07_modo_oscuro.png)
+<p align="center">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_06_emojis.png" width="32%" alt="Emojis">
+  <img src="CAPTURAS/ilustraciones_promocionales/promo_07_modo_oscuro.png" width="32%" alt="Modo oscuro">
+</p>
 
 ## Descargar
 
