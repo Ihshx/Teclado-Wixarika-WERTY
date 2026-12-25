@@ -46,7 +46,7 @@ Teclado Wixárika (WERTY) es una aplicación gratuita para Android creada para f
 
 ## Descargar
 
-**[DESCARGAR TECLADO WIXÁRIKA (WERTY) v8.0](https://github.com/Ihshx/Teclado-Wixarika-WERTY/releases/latest)**
+[**⬇ DESCARGAR TECLADO WIXÁRIKA (WERTY) v8.0**](https://github.com/Ihshx/Teclado-Wixarika-WERTY/releases/download/v8.0/TecladoWixarika-v8.apk)
 
 La aplicación se distribuye mediante un archivo APK para Android.
 
