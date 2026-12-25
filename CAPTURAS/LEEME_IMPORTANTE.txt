@@ -1,0 +1,21 @@
+NO HAY CAPTURAS REALES. HAY ILUSTRACIONES PROMOCIONALES.
+
+La app nunca se ejecuto en un celular o emulador durante su desarrollo, por eso no existen capturas
+reales de pantalla.
+
+En la carpeta ilustraciones_promocionales hay 7 imagenes (1080x1920) generadas por computadora, con
+los mismos colores, medidas, teclas y textos del codigo de la app:
+  01 Activacion en dos pasos      05 Numeros y simbolos
+  02 Escribir en wixarika         06 Emojis
+  03 Acentos y vocales dobles     07 Modo oscuro
+  04 Mayusculas
+
+SON ILUSTRACIONES, NO CAPTURAS. Detalles que pueden diferir del telefono real: la fuente, el
+tamano exacto de las teclas, las animaciones, la vista previa de tecla y el marco del telefono.
+La "Nota nueva" es una app generica dibujada para el ejemplo, no una app real.
+
+Antes de publicar, reemplazalas por capturas tomadas en un telefono real, o ponlas en la tienda
+como imagenes promocionales y no como capturas. Algunas tiendas pueden rechazar imagenes que no
+representen la app con fidelidad.
+Para tomar capturas reales: instala la APK, abre el teclado en una app de notas y usa el boton de
+captura del telefono en cada pantalla.
