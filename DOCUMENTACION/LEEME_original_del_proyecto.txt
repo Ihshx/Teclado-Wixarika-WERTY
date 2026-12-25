@@ -1,0 +1,17 @@
+TECLADO WIXARIKA (Kotlin)
+
+ANDROID STUDIO
+1. Descomprime el zip.
+2. File > Open > carpeta TecladoWixarika. Espera a que termine "Gradle Sync"
+   (necesita internet la primera vez).
+3. Conecta tu celular con depuracion USB y presiona Run.
+4. En la app: Activar teclado, Elegir teclado y probar.
+
+Teclas, alternativas, simbolos y emojis: Distribucion.kt
+Diseno y comportamiento: TecladoService.kt
+
+Si ya instalaste el APK y Android Studio no deja instalar encima (firma
+distinta), desinstala la app anterior.
+
+compilar.sh y prueba.keystore (contrasena: android) solo sirven para generar el
+APK de prueba sin Android Studio. No uses esa llave para publicar.

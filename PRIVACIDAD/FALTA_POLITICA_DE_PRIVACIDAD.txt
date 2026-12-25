@@ -1,0 +1,7 @@
+NO EXISTE UNA POLITICA DE PRIVACIDAD ESCRITA.
+Datos tecnicos comprobados que servirian para redactarla (no son la politica):
+- La APK no declara el permiso INTERNET.
+- Permiso declarado: POST_NOTIFICATIONS, solo para el recordatorio de configuracion.
+- El codigo guarda en el celular, en SharedPreferences, solo los ajustes de vibracion, sonido y
+  vista previa, y los ultimos emojis usados. No guarda lo que se escribe.
+Falta: el texto de la politica, un correo de contacto y, si la tienda lo pide, una direccion web publica.

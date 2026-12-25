@@ -1,0 +1,20 @@
+FICHA TECNICA - Teclado wixarika (Wixarika WERTY)
+Datos leidos de la APK TecladoWixarika-v8.apk sin modificarla.
+
+Nombre mostrado ......... Teclado wixárika
+Identificador (paquete) . mx.wixarika.teclado
+Version ................. 8.0 (versionCode 8)
+Android minimo .......... 6.0, API 23
+Android de destino ...... API 34
+Tipo .................... Teclado (metodo de entrada), servicio mx.wixarika.teclado.TecladoService
+Actividad de inicio ..... mx.wixarika.teclado.ConfigActivity (guia de activacion)
+Idioma del subtipo ...... hch, "Wixárika (WERTY)"
+Permisos ................ android.permission.POST_NOTIFICATIONS (solo para el recordatorio de configuracion)
+Internet ................ la APK NO declara el permiso INTERNET
+Tamano de la APK ........ 678316 bytes
+SHA-256 de la APK ....... bcffb50f3326c9967495f774c032be9c106f3c2771414897a14f3cbeb7b72c3b
+Firmas .................. v1, v2 y v3 validas (v4 no)
+Certificado ............. CN=Prueba, RSA 2048
+SHA-256 del certificado . 9d279505a124e22128ba69fc207732927cbfe0d34cdcb56ed718e82b967afe23
+Marcada debuggable ...... no
+Terceros ................ lista de emojis de Emojibase (licencia en DOCUMENTACION/LICENCIA-emojibase.txt)

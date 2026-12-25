@@ -1,0 +1,15 @@
+ESTA APK NO ES UNA APK "RELEASE" LISTA PARA DISTRIBUCION
+
+La firma es valida, pero es una llave de PRUEBA, no una llave de publicacion:
+- El certificado es "CN=Prueba".
+- La llave (prueba.keystore) tiene la contrasena "android", escrita en el LEEME del
+  proyecto, y viaja dentro del ZIP del proyecto.
+- La APK se genero con el script compilar.sh, no con una compilacion release de Gradle.
+
+Por que importa:
+- Aptoide rechaza una version nueva si no esta firmada con la misma llave que la
+  version publicada. Quedaria atada para siempre a una llave cuya clave es publica.
+- Quien tenga el ZIP puede firmar otra APK con la misma firma y pasar por tu app.
+
+No se modifico la firma ni el paquete, como pediste. La solucion es crear tu propia
+llave privada y firmar desde Android Studio ANTES de la primera publicacion.
