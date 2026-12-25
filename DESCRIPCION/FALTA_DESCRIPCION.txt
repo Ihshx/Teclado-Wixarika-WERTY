@@ -1,4 +1,0 @@
-NO EXISTE UNA DESCRIPCION DE TIENDA ESCRITA.
-Lo unico que existe es el nombre de la app ("Teclado wixárika") y el nombre del idioma
-("Wixárika (WERTY)"), en INFORMACION_TECNICA/archivos_del_proyecto/strings.xml.
-Faltan: descripcion corta, descripcion larga, novedades de la version y datos de contacto.
